@@ -1,18 +1,28 @@
 # Password Generator (Improved)
 
-A simple Python password generator that supports length, character sets, and strength checking.
+A simple Python password generator with options for length, symbols, digits and a basic strength indicator.
 
 ## Features
-- Customizable length
-- Option to include uppercase, lowercase, digits, symbols
-- Simple strength indicator
+- Custom length
+- Toggle uppercase, lowercase, digits, symbols
+- Basic password strength feedback
 
-## How to use
-1. Download the repository or the latest release ZIP.
+## Usage
+1. Download or clone the repo.
 2. Run: `python password_generator.py`
-3. Follow the on-screen prompts.
+3. Follow the on-screen options.
 
-## Contact / Custom Work
-If you want a custom version (e.g., GUI, stronger entropy rules), contact me: whatsapp number: 0706659035
-PayPal link: https://www.paypal.com/ncp/payment/X7P48GQFW4DCE
-M-Pesa number: 0706659035 
+## Download
+Latest release: https://github.com/brianwanjala/password-generator/releases/latest
+
+## Custom Versions & Pricing
+Want a custom version (GUI, stronger entropy, export feature)?
+- PayPal: https://www.paypal.com/ncp/payment/X7P48GQFW4DCE
+- M-Pesa: Send to +254706659035 (BRIAN WANJALA) — DM payment screenshot and request.
+
+Example prices:
+- Simple tweak: Ksh 500 / $5
+- New feature: Ksh 1500 / $15
+- GUI/basic app: Ksh 5000 / $50
+
+After payment, send a short description of what you want and I’ll deliver a zipped script and usage instructions.
