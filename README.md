@@ -13,4 +13,5 @@ A simple Python password generator that supports length, character sets, and str
 3. Follow the on-screen prompts.
 
 ## Contact / Custom Work
-If you want a custom version (e.g., GUI, stronger entropy rules), contact me: [PayPal link / M-Pesa number] 
+If you want a custom version (e.g., GUI, stronger entropy rules), contact me: [PayPal link: https://www.paypal.com/ncp/payment/X7P48GQFW4DCE
+M-Pesa number: 0706659035] 
